@@ -1,0 +1,6 @@
+# Machine-local agent CLI state
+.acli_update_check
+
+# Python bytecode
+__pycache__/
+*.pyc
