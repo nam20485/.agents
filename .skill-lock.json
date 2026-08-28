@@ -1,0 +1,206 @@
+{
+  "version": 3,
+  "skills": {
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
+      "installedAt": "2026-06-06T07:26:12.925Z",
+      "updatedAt": "2026-06-06T07:26:12.925Z"
+    },
+    "gemini-api-dev": {
+      "source": "google-gemini/gemini-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google-gemini/gemini-skills.git",
+      "skillPath": "skills/gemini-api-dev/SKILL.md",
+      "skillFolderHash": "5a9c205998173198f4db6e8cbcaa59d62029e4dd",
+      "installedAt": "2026-06-06T07:26:08.080Z",
+      "updatedAt": "2026-06-06T07:26:08.080Z"
+    },
+    "gemini-interactions-api": {
+      "source": "google-gemini/gemini-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google-gemini/gemini-skills.git",
+      "skillPath": "skills/gemini-interactions-api/SKILL.md",
+      "skillFolderHash": "b5dfcb4bff9498974f5b7fede523961644469355",
+      "installedAt": "2026-06-06T07:27:04.094Z",
+      "updatedAt": "2026-06-06T07:27:04.094Z"
+    },
+    "gemini-live-api-dev": {
+      "source": "google-gemini/gemini-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google-gemini/gemini-skills.git",
+      "skillPath": "skills/gemini-live-api-dev/SKILL.md",
+      "skillFolderHash": "ed0284691872f97c804c78b68b58b724da6d87ea",
+      "installedAt": "2026-06-06T07:26:52.037Z",
+      "updatedAt": "2026-06-06T07:26:52.037Z"
+    },
+    "gh-stack": {
+      "source": "github/gh-stack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/gh-stack.git",
+      "skillPath": "skills/gh-stack/SKILL.md",
+      "skillFolderHash": "c95c8b5b4dd850f3fef007b304428f5684f2fb87",
+      "installedAt": "2026-07-30T18:44:47Z",
+      "updatedAt": "2026-07-30T18:46:05Z"
+    },
+    "microsoft-foundry": {
+      "source": "microsoft/azure-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/microsoft/azure-skills.git",
+      "skillPath": ".github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
+      "skillFolderHash": "5ee1d3626382f44f66466fa1f6ba85e77b275387",
+      "installedAt": "2026-05-28T23:50:10.284Z",
+      "updatedAt": "2026-07-29T23:19:40.851Z"
+    },
+    "qdrant-deployment-options": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qdrant/skills.git",
+      "skillPath": "skills/qdrant-deployment-options/SKILL.md",
+      "skillFolderHash": "ba42203ac7b5516ff04cee0f56953970112cf9da",
+      "installedAt": "2026-06-07T00:06:14.810Z",
+      "updatedAt": "2026-06-07T00:06:14.810Z"
+    },
+    "qdrant-monitoring": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qdrant/skills.git",
+      "skillPath": "skills/qdrant-monitoring/SKILL.md",
+      "skillFolderHash": "8f06962edb378359d558da7d582d2af4dcd3adcd",
+      "installedAt": "2026-06-07T00:06:14.811Z",
+      "updatedAt": "2026-06-07T00:06:14.811Z"
+    },
+    "qdrant-performance-optimization": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qdrant/skills.git",
+      "skillPath": "skills/qdrant-performance-optimization/SKILL.md",
+      "skillFolderHash": "e99ec276bed939d27a96c3457abaabc048705409",
+      "installedAt": "2026-06-07T00:06:14.811Z",
+      "updatedAt": "2026-06-07T00:06:14.811Z"
+    },
+    "qdrant-search-quality": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qdrant/skills.git",
+      "skillPath": "skills/qdrant-search-quality/SKILL.md",
+      "skillFolderHash": "db986fb8eddccf95d63f3c27b3fb2dc6324d7b71",
+      "installedAt": "2026-06-07T00:06:14.812Z",
+      "updatedAt": "2026-06-07T00:06:14.812Z"
+    },
+    "qdrant-version-upgrade": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qdrant/skills.git",
+      "skillPath": "skills/qdrant-version-upgrade/SKILL.md",
+      "skillFolderHash": "96be1259d6a7c8e4513af298820aeed3090db93e",
+      "installedAt": "2026-06-07T00:06:14.812Z",
+      "updatedAt": "2026-06-07T00:06:14.812Z"
+    },
+    "ralph-tui-create-beads": {
+      "source": "subsy/ralph-tui",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/subsy/ralph-tui.git",
+      "skillPath": "skills/ralph-tui-create-beads/SKILL.md",
+      "skillFolderHash": "7a98b4e3f96f463dd70fd9f9a75ca9340dc55aad",
+      "installedAt": "2026-06-27T06:59:18.382Z",
+      "updatedAt": "2026-06-27T06:59:18.382Z"
+    },
+    "ralph-tui-create-beads-rust": {
+      "source": "subsy/ralph-tui",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/subsy/ralph-tui.git",
+      "skillPath": "skills/ralph-tui-create-beads-rust/SKILL.md",
+      "skillFolderHash": "779eaa0fb04f828b38d97938257ae70f70b74a0f",
+      "installedAt": "2026-06-27T06:58:59.949Z",
+      "updatedAt": "2026-06-27T06:58:59.949Z"
+    },
+    "ralph-tui-create-json": {
+      "source": "subsy/ralph-tui",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/subsy/ralph-tui.git",
+      "skillPath": "skills/ralph-tui-create-json/SKILL.md",
+      "skillFolderHash": "8773e8874e3eaa4d59e2cd871999d7d426fc2ec3",
+      "installedAt": "2026-06-27T06:59:23.488Z",
+      "updatedAt": "2026-06-27T06:59:23.488Z"
+    },
+    "ralph-tui-prd": {
+      "source": "subsy/ralph-tui",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/subsy/ralph-tui.git",
+      "skillPath": "skills/ralph-tui-prd/SKILL.md",
+      "skillFolderHash": "bf73ca88685816787c9822388db5b6519dd0848e",
+      "installedAt": "2026-06-27T06:59:27.795Z",
+      "updatedAt": "2026-06-27T06:59:27.795Z"
+    },
+    "google-agents-cli-adk-code": {
+      "source": "google/agents-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google/agents-cli.git",
+      "skillPath": "skills/google-agents-cli-adk-code/SKILL.md",
+      "skillFolderHash": "b12dde7cd9d5523893667e7858c16960d0922c7c",
+      "installedAt": "2026-08-14T11:47:39.945Z",
+      "updatedAt": "2026-08-14T11:47:39.945Z"
+    },
+    "google-agents-cli-deploy": {
+      "source": "google/agents-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google/agents-cli.git",
+      "skillPath": "skills/google-agents-cli-deploy/SKILL.md",
+      "skillFolderHash": "dc9c11902918c1d85ae1a18a4b2638c6eb6f7524",
+      "installedAt": "2026-08-14T11:47:39.946Z",
+      "updatedAt": "2026-08-14T11:47:39.946Z"
+    },
+    "google-agents-cli-eval": {
+      "source": "google/agents-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google/agents-cli.git",
+      "skillPath": "skills/google-agents-cli-eval/SKILL.md",
+      "skillFolderHash": "a1c12a383b5615c64c3e535856c33d48ac07b07d",
+      "installedAt": "2026-08-14T11:47:39.947Z",
+      "updatedAt": "2026-08-14T11:47:39.947Z"
+    },
+    "google-agents-cli-observability": {
+      "source": "google/agents-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google/agents-cli.git",
+      "skillPath": "skills/google-agents-cli-observability/SKILL.md",
+      "skillFolderHash": "795ea07573fec3cea9d78c9ae36c4fa3d37ad446",
+      "installedAt": "2026-08-14T11:47:39.948Z",
+      "updatedAt": "2026-08-14T11:47:39.948Z"
+    },
+    "google-agents-cli-publish": {
+      "source": "google/agents-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google/agents-cli.git",
+      "skillPath": "skills/google-agents-cli-publish/SKILL.md",
+      "skillFolderHash": "8be9ee739fb5006761ee02786cdbc72c422ea85b",
+      "installedAt": "2026-08-14T11:47:39.948Z",
+      "updatedAt": "2026-08-14T11:47:39.948Z"
+    },
+    "google-agents-cli-scaffold": {
+      "source": "google/agents-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google/agents-cli.git",
+      "skillPath": "skills/google-agents-cli-scaffold/SKILL.md",
+      "skillFolderHash": "2bfbec99c972129f1e8a38ba2b7e3c4d79551639",
+      "installedAt": "2026-08-14T11:47:39.949Z",
+      "updatedAt": "2026-08-14T11:47:39.949Z"
+    },
+    "google-agents-cli-workflow": {
+      "source": "google/agents-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google/agents-cli.git",
+      "skillPath": "skills/google-agents-cli-workflow/SKILL.md",
+      "skillFolderHash": "f324551cbec07a0faeb433c9bd75515e848e158b",
+      "installedAt": "2026-08-14T11:47:39.950Z",
+      "updatedAt": "2026-08-14T11:47:39.950Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  }
+}
