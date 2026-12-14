@@ -1,5 +1,10 @@
 # Machine-local agent CLI state
 .acli_update_check
+.acli_skills_check
+
+# Agent session scratch and local archives of removed skills
+.qwen/
+.archive/
 
 # Python bytecode
 __pycache__/
