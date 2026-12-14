@@ -1,0 +1,7 @@
+{
+  // Vendor skill trees are synced as-is; wide tables, fenced code, and
+  // headings cannot wrap at 80 columns. Same exemptions as delta-qwen.
+  "config": {
+    "MD013": { "tables": false, "code_blocks": false, "headings": false }
+  }
+}

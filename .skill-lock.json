@@ -51,9 +51,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/microsoft/azure-skills.git",
       "skillPath": ".github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
-      "skillFolderHash": "5ee1d3626382f44f66466fa1f6ba85e77b275387",
+      "skillFolderHash": "52a30bf4312752fc39bd64677d3b51287f7552dc",
       "installedAt": "2026-05-28T23:50:10.284Z",
-      "updatedAt": "2026-07-29T23:19:40.851Z"
+      "updatedAt": "2026-12-03T06:49:48.138Z"
     },
     "qdrant-deployment-options": {
       "source": "qdrant/skills",
@@ -198,9 +198,194 @@
       "skillFolderHash": "f324551cbec07a0faeb433c9bd75515e848e158b",
       "installedAt": "2026-08-14T11:47:39.950Z",
       "updatedAt": "2026-08-14T11:47:39.950Z"
+    },
+    "qwencloud-audio-tts": {
+      "source": "qwencloud/qwencloud-ai",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qwencloud/qwencloud-ai.git",
+      "skillPath": "skills/audio/qwencloud-audio-tts/SKILL.md",
+      "skillFolderHash": "56f490236ce3e3036ec934099abeec1a5ea0e308",
+      "installedAt": "2026-08-30T18:21:31.432Z",
+      "updatedAt": "2026-08-30T18:21:31.432Z"
+    },
+    "qwencloud-image-generation": {
+      "source": "qwencloud/qwencloud-ai",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qwencloud/qwencloud-ai.git",
+      "skillPath": "skills/image/qwencloud-image-generation/SKILL.md",
+      "skillFolderHash": "ef684ca157431da1b93b93d4d2b0ef75be64de1b",
+      "installedAt": "2026-08-30T18:21:31.433Z",
+      "updatedAt": "2026-08-30T18:21:31.433Z"
+    },
+    "qwencloud-model-selector": {
+      "source": "qwencloud/qwencloud-ai",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qwencloud/qwencloud-ai.git",
+      "skillPath": "skills/models/qwencloud-model-selector/SKILL.md",
+      "skillFolderHash": "446d98c995be1fcf8188b434954ce5caac56ddfb",
+      "installedAt": "2026-08-30T18:21:31.434Z",
+      "updatedAt": "2026-08-30T18:21:31.434Z"
+    },
+    "qwencloud-ops-auth": {
+      "source": "qwencloud/qwencloud-ai",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qwencloud/qwencloud-ai.git",
+      "skillPath": "skills/ops/qwencloud-ops-auth/SKILL.md",
+      "skillFolderHash": "eb7a69b34dba581c21600f81bf338134a060208a",
+      "installedAt": "2026-08-30T18:21:31.434Z",
+      "updatedAt": "2026-08-30T18:21:31.434Z"
+    },
+    "qwencloud-update-check": {
+      "source": "qwencloud/qwencloud-ai",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qwencloud/qwencloud-ai.git",
+      "skillPath": "skills/ops/qwencloud-update-check/SKILL.md",
+      "skillFolderHash": "c0397c5e1ff0e3a1b99828a51898170b7128d8ee",
+      "installedAt": "2026-08-30T18:21:31.435Z",
+      "updatedAt": "2026-08-30T18:21:31.435Z"
+    },
+    "qwencloud-text": {
+      "source": "qwencloud/qwencloud-ai",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qwencloud/qwencloud-ai.git",
+      "skillPath": "skills/text/qwencloud-text/SKILL.md",
+      "skillFolderHash": "11df46858159b80e9809292c2460efdd3ce9d584",
+      "installedAt": "2026-08-30T18:21:31.435Z",
+      "updatedAt": "2026-08-30T18:21:31.435Z"
+    },
+    "qwencloud-usage": {
+      "source": "qwencloud/qwencloud-ai",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qwencloud/qwencloud-ai.git",
+      "skillPath": "skills/usage/qwencloud-usage/SKILL.md",
+      "skillFolderHash": "bdab04e9aa736368be54ae6d26e16a95ae490c2e",
+      "installedAt": "2026-08-30T18:21:31.436Z",
+      "updatedAt": "2026-08-30T18:21:31.436Z"
+    },
+    "qwencloud-video-generation": {
+      "source": "qwencloud/qwencloud-ai",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qwencloud/qwencloud-ai.git",
+      "skillPath": "skills/video/qwencloud-video-generation/SKILL.md",
+      "skillFolderHash": "7e740594158132c46633103519dde64d65dd8088",
+      "installedAt": "2026-08-30T18:21:31.437Z",
+      "updatedAt": "2026-08-30T18:21:31.437Z"
+    },
+    "qwencloud-vision": {
+      "source": "qwencloud/qwencloud-ai",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/qwencloud/qwencloud-ai.git",
+      "skillPath": "skills/vision/qwencloud-vision/SKILL.md",
+      "skillFolderHash": "f123fc72b8ecda06f449620c065376952ee09b61",
+      "installedAt": "2026-08-30T18:21:31.437Z",
+      "updatedAt": "2026-08-30T18:21:31.437Z"
+    },
+    "qwencloud-deploy": {
+      "source": "QwenCloud/qwencloud-deploy",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/QwenCloud/qwencloud-deploy.git",
+      "skillPath": "skill/SKILL.md",
+      "skillFolderHash": "7623c1c6c1b1f363ee309af76f2b83ca0e87f3ff",
+      "installedAt": "2026-08-30T18:22:33.331Z",
+      "updatedAt": "2026-08-30T18:22:33.331Z"
+    },
+    "herdr": {
+      "source": "herdrdev/herdr",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/herdrdev/herdr.git",
+      "skillPath": "skills/herdr/SKILL.md",
+      "skillFolderHash": "2be0d86d481d1bb29c62e11ef37b78d27d01b478",
+      "installedAt": "2026-10-25T06:38:27.942Z",
+      "updatedAt": "2026-10-25T06:38:27.942Z"
+    },
+    "cf-cli": {
+      "source": "cloudflare/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/skills.git",
+      "skillPath": "skills/cf-cli/SKILL.md",
+      "skillFolderHash": "1ca024bb576e6b43e7c10b3fb5b71a6fb39de7af",
+      "installedAt": "2026-10-25T09:40:20.108Z",
+      "updatedAt": "2026-10-25T09:40:20.108Z"
+    },
+    "cloudflare": {
+      "source": "cloudflare/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/skills.git",
+      "skillPath": "skills/cloudflare/SKILL.md",
+      "skillFolderHash": "d964e627e14032b05351d06d7f06fed14362350e",
+      "installedAt": "2026-10-25T09:40:20.109Z",
+      "updatedAt": "2026-10-25T09:40:20.109Z"
+    },
+    "web-perf": {
+      "source": "cloudflare/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/skills.git",
+      "skillPath": "skills/web-perf/SKILL.md",
+      "skillFolderHash": "c4c15a909ae86c00d4fbf841238bbf56eb505ac8",
+      "installedAt": "2026-10-25T09:40:20.110Z",
+      "updatedAt": "2026-10-25T09:40:20.110Z"
+    },
+    "workers-best-practices": {
+      "source": "cloudflare/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/skills.git",
+      "skillPath": "skills/workers-best-practices/SKILL.md",
+      "skillFolderHash": "60b76163741cb3464f710138ee2023e06403aaa5",
+      "installedAt": "2026-10-25T09:40:20.111Z",
+      "updatedAt": "2026-10-25T09:40:20.111Z"
+    },
+    "workers-profiling": {
+      "source": "cloudflare/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/skills.git",
+      "skillPath": "skills/workers-profiling/SKILL.md",
+      "skillFolderHash": "22073dfa5402d7373c775460f2d6822565c6ccd6",
+      "installedAt": "2026-10-25T09:40:20.112Z",
+      "updatedAt": "2026-10-25T09:40:20.112Z"
+    },
+    "wrangler": {
+      "source": "cloudflare/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/skills.git",
+      "skillPath": "skills/wrangler/SKILL.md",
+      "skillFolderHash": "a6f70b001b36794b778ed888fc372df40d59e6ca",
+      "installedAt": "2026-10-25T09:40:20.112Z",
+      "updatedAt": "2026-10-25T09:40:20.112Z"
+    },
+    "gateway-workers": {
+      "source": "cloudflare/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/skills.git",
+      "skillPath": "skills/gateway-workers/SKILL.md",
+      "skillFolderHash": "f46b59a9ddb849878477aca0f8709755a1b6a700",
+      "installedAt": "2026-10-25T09:40:20.113Z",
+      "updatedAt": "2026-10-25T09:40:20.113Z"
     }
   },
   "dismissed": {
     "findSkillsPrompt": true
-  }
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed",
+    "hermes-agent",
+    "junie",
+    "kimchi",
+    "kiro-cli",
+    "qoder",
+    "qwen-code",
+    "zcode"
+  ]
 }

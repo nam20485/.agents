@@ -31,8 +31,20 @@ LINE_PATS=()
 
 is_binary() {
   local f="$1"
-  file -b --mime-type "$f" 2>/dev/null | grep -q '^text/' || return 0
-  return 1
+  local mime enc
+  mime="$(file -b --mime-type "$f" 2>/dev/null || true)"
+  [[ "$mime" == text/* ]] && return 1
+  # `file` classifies JSON configs (appsettings.json, package.json, ...) as
+  # application/json, not text/* — the old text-only check silently skipped
+  # them, which is a prime secret-leak vector. Scan anything whose content is
+  # text-encoded; skip only genuinely binary payloads.
+  enc="$(file -b --mime-encoding "$f" 2>/dev/null || true)"
+  case "$enc" in
+    us-ascii|utf-8|utf8|utf-16*|iso-8859-*)
+      [[ "$mime" == application/octet-stream ]] && return 0
+      return 1 ;;
+  esac
+  return 0
 }
 
 is_lockfile() {

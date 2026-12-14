@@ -42,6 +42,8 @@ expect_blocked short-creds.yml  "short values under credential keys"
 expect_blocked compose-creds.yml "postgres password + DATABASE_URL connection string"
 expect_clean   placeholders.yml "placeholders / interpolation / redaction"
 expect_clean   compose-clean.yml "interpolation, booleans, non-secret config"
+expect_blocked appsettings-secret.json "quoted password under credential key in JSON (application/json mime, regression: was skipped as binary)"
+expect_clean   appsettings-safe.json   "JSON with interpolated env-var placeholders is clean"
 
 # --- repo-local allowlist (.secretscan-allow) feature --------------------
 # Uses a real temp git repo (no SECRET_SCAN_FILES) so the allowlist loader runs.
